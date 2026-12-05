@@ -1,0 +1,20 @@
+{
+  "name": "requests_credssp",
+  "package": "requests-credssp",
+  "version": "1.0.0",
+  "title": "مكتبة requests_credssp — مكتبة requests_credssp للغة APL للغة APL",
+  "description": "مكتبة requests_credssp للغة APL. كلمات عربية للغة APL تلف حزمة requests_credssp.",
+  "entry": "requests_credssp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "requests-credssp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "requests_credssp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-requests_credssp"
+}
